@@ -1,0 +1,28 @@
+Proceso programa2
+Entero b=4,c=3,d=5;
+Caracter x='s';
+Real suma = 4.5, f;
+Entero a;
+Leer a;
+ Si (a>b) Entonces
+  Leer b;
+  Leer c;
+  Leer d;
+  Leer suma;
+  Escribir "hola mundo";
+ FinSi
+Mientras(x/y+8*45&&h)Hacer
+  Leer f;
+
+FinMientras
+FinProceso
+
+Entero Funcion factorial(n)
+Entero i=1;
+Mientras(i<=n)Hacer
+  fact=fat*i;
+  i=i+1;
+FinMientras
+Regresar fact;
+FinFuncion 
+//ya lo revise xd

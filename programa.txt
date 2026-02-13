@@ -1,0 +1,24 @@
+Proceso programa2
+Entero a=4,b=3,c=5;
+Caracter d='s', e = 'g';
+Real suma = 4.5, resta = 7.9;
+Logico ve = Verdadero, fa = Falso;
+Para i = 0 Hasta j Hacer
+
+FinPara
+Real real = 4.9;
+Entero hola = 2;
+Caracter carr = 'h';
+Leer a;
+Leer b;
+Leer c;
+Leer d;
+Leer e;
+Leer suma;
+Leer resta;
+Leer ve;
+Leer fa;
+Leer hola;
+
+a=20;
+FinProceso
